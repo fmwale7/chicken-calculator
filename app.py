@@ -41,11 +41,11 @@ with st.form("calculator_form"):
     st.markdown("---")
 
     # Section 2: Stock & Health
-    st.header("2. Stock & Health")
+    st.header("2. Stock")
     col3, col4 = st.columns(2)
     
     with col3:
-        chicks_qty = st.number_input("Number of Chicks Buying", min_value=0.0, step=10.0)
+        chicks_qty = st.number_input("Number of Chicks to Buy", min_value=0.0, step=10.0)
         vaccines_cost = st.number_input("Total Cost of Vaccines", min_value=0.0, step=10.0)
     
     with col4:
